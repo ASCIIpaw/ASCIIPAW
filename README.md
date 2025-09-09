@@ -1,4 +1,5 @@
-## Hi there 👋
+
+[![TryHackMe Badge](https://tryhackme-badges.s3.amazonaws.com/0N1S3C.png)](https://tryhackme.com/p/0N1S3C)
 
 <!--
 **ASCIIpaw/ASCIIPAW** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
